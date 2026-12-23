@@ -7,9 +7,9 @@
     "publishedAt": "2026-11-12T04:06:05Z",
     "prerelease": false,
     "assetID": 738003735,
-    "downloads": 706
+    "downloads": 729
   },
-  "total": 818,
+  "total": 849,
   "releases": [
     {
       "tag": "build-43150178566",
@@ -17,7 +17,7 @@
       "publishedAt": "2026-11-12T04:06:05Z",
       "prerelease": false,
       "assetID": 738003735,
-      "downloads": 706
+      "downloads": 729
     },
     {
       "tag": "build-41096481874",
@@ -57,7 +57,7 @@
       "publishedAt": "2026-10-22T06:09:27Z",
       "prerelease": false,
       "assetID": 664863554,
-      "downloads": 32
+      "downloads": 34
     },
     {
       "tag": "build-39627332114",
@@ -73,7 +73,7 @@
       "publishedAt": "2026-10-19T19:37:23Z",
       "prerelease": false,
       "assetID": 657234830,
-      "downloads": 9
+      "downloads": 11
     },
     {
       "tag": "build-39233571132",
@@ -81,7 +81,7 @@
       "publishedAt": "2026-10-19T10:15:44Z",
       "prerelease": false,
       "assetID": 655926210,
-      "downloads": 7
+      "downloads": 9
     },
     {
       "tag": "ci-run-38920202426-untested",
@@ -89,8 +89,8 @@
       "publishedAt": "2026-10-16T15:04:00Z",
       "prerelease": false,
       "assetID": 647682223,
-      "downloads": 22
+      "downloads": 24
     }
   ],
-  "collectedAt": "2026-12-23T06:11:40+00:00"
+  "collectedAt": "2026-12-23T13:58:37+00:00"
 }
