@@ -7,9 +7,9 @@
     "publishedAt": "2026-11-12T04:06:05Z",
     "prerelease": false,
     "assetID": 738003735,
-    "downloads": 976
+    "downloads": 1000
   },
-  "total": 1100,
+  "total": 1124,
   "releases": [
     {
       "tag": "build-43150178566",
@@ -17,7 +17,7 @@
       "publishedAt": "2026-11-12T04:06:05Z",
       "prerelease": false,
       "assetID": 738003735,
-      "downloads": 976
+      "downloads": 1000
     },
     {
       "tag": "build-41096481874",
@@ -92,5 +92,5 @@
       "downloads": 24
     }
   ],
-  "collectedAt": "2026-12-28T06:51:56+00:00"
+  "collectedAt": "2026-12-28T22:37:34+00:00"
 }
